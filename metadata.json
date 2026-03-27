@@ -1,0 +1,9 @@
+{
+  "name": "Local Lens",
+  "description": "The Intelligent Tourist Companion App. Turn any tourist into a local insider in 60 seconds. Features scam radar, price verification, and cultural storytelling.",
+  "requestFramePermissions": [
+    "camera",
+    "geolocation",
+    "microphone"
+  ]
+}
